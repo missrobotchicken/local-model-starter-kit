@@ -11,6 +11,7 @@ You do not need a data center. A decent laptop or a mid-range desktop gets you f
 1. [Pick your model](01-pick-your-model.md) - which model for which job, and the handful actually worth running right now.
 2. [Run it](02-run-it.md) - copy and paste setup for Ollama and LM Studio, plus the things that trip people up.
 3. [Hardware](03-hardware.md) - a quick way to tell what your machine can run.
+4. [Build your own eval](04-build-your-own-eval/) - a script to test models on your own work, because the leaderboards will not.
 
 ## How to use this
 

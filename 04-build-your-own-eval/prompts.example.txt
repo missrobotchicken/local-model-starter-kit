@@ -1,0 +1,18 @@
+# Your own eval prompts. One prompt per line.
+# Lines that are blank or start with # are ignored.
+#
+# Replace everything below with ten to twenty REAL prompts from your own work.
+# The real stuff you do every day, not clever test questions.
+# Pull them from your last week of chats.
+#
+# Before you grade, write one line for each describing what a good answer
+# looks like. Grade pass or fail against that.
+
+Summarize this meeting note into three action items: we agreed to ship the login fix Friday, Dana will write the release notes, and we still need legal to review the new terms.
+Write a polite email declining a vendor demo without closing the door for later.
+Explain what a database index does to someone who has never written SQL.
+Rewrite this sentence to be shorter and clearer: "Due to the fact that the server was experiencing an elevated level of traffic, the response times were negatively impacted."
+Given a list of customer emails and signup dates, write a Python snippet that counts signups per month.
+Turn these rough notes into a clear one-paragraph project update for a client.
+What questions should I ask a contractor before hiring them to remodel a kitchen?
+Draft a friendly reminder text to a client whose invoice is five days overdue.
